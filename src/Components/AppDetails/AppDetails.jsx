@@ -18,9 +18,36 @@ const AppDetails = () => {
     
    const oneApp =data.find(app =>app.id === appId)
     console.log(oneApp);
-    const {image,title,companyName,downloads,ratingAvg,reviews,rating,description}
+    const {image,title,companyName,downloads,ratingAvg,reviews,rating,description,size}
     
     =oneApp ;
+
+    const handleAddtoLocal =()=>{
+        const existingList =JSON.parse(localStorage.getItem('install'))
+       
+
+       let updatedList =[]
+
+       if(existingList){
+        const isDupliacte =existingList.some(p=>p.id === oneApp.id)
+
+         if(isDupliacte) return alert("Already install")
+
+         
+
+         updatedList =[...existingList,oneApp]
+        
+
+       }
+       else{
+        updatedList.push(oneApp)
+       }
+       localStorage.setItem("install",JSON.stringify(updatedList))
+       
+       
+        // localStorage.setItem("install",JSON.stringify(oneApp))
+
+    }
     
      
 
@@ -59,8 +86,15 @@ const AppDetails = () => {
                     </div>
 
                     
+               
 
 
+                </div>
+                 <div className='flex flex-col' >
+
+
+                    <button onClick={handleAddtoLocal}
+                     className='bg-green-400 text-2xl text-white font-bold p-2 rounded-md mt-25 border-2'>Install Now :{size}MB</button>
 
                 </div>
 
