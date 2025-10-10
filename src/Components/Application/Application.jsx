@@ -1,7 +1,14 @@
 import React, { Suspense } from 'react';
 import SingleApp from '../SingleApp/SingleApp';
+import useProduct from '../Hooks/useProduct';
+import { Link } from 'react-router';
 const Application = ({appdata}) => {
-      const fetureData =appdata.slice(0,6)
+const {products,loading,error} =useProduct()
+console.log(products);
+
+
+
+      const fetureData =products.slice(0,6)
     return (
         <div>
             <section className='text-center mb-3 '>
@@ -21,8 +28,9 @@ const Application = ({appdata}) => {
         
             </section>
             <div className='flex justify-center items-center mb-5'>
-
+            <Link to="/about">
              <button className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] p-2 text-2xl text-white font-semibold  "> Show All</button>
+            </Link>        
             </div>
         </div>
     );

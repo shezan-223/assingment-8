@@ -5,6 +5,7 @@ import { useLoaderData } from 'react-router';
 
 const Home = () => {
     const appdata =useLoaderData() ;
+    // {}
   
     
     

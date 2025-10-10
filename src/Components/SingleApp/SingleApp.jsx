@@ -5,7 +5,7 @@ import { Link } from "react-router";
 const SingleApp = ({app}) => {
 
  
-const {image,downloads,title,ratingAvg,id}  =app
+const {image,downloads,title,ratingAvg,id,description}  =app
 
     
     return ( 
@@ -23,7 +23,7 @@ const {image,downloads,title,ratingAvg,id}  =app
     {title}
       
     </h2>
-    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+    <p>{description}</p>
     <div className="card-actions justify-between">
       <div className="badge badge-outline text-green-400 "> <MdDownload />{downloads}</div>
       <div className="badge badge-outline text-orange-300"><FaStar /> {ratingAvg}</div>

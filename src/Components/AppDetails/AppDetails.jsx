@@ -18,7 +18,7 @@ const AppDetails = () => {
     
    const oneApp =data.find(app =>app.id === appId)
     console.log(oneApp);
-    const {image,title,companyName,downloads,ratingAvg,reviews,rating}
+    const {image,title,companyName,downloads,ratingAvg,reviews,rating,description}
     
     =oneApp ;
     

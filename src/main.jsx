@@ -10,6 +10,7 @@ import Root from './Components/Root/Root.jsx';
 import Home from './Components/Home/Home.jsx';
 import ErrorPage from './Components/ErrorPage/ErrorPage.jsx';
 import AppDetails from './Components/AppDetails/AppDetails.jsx';
+import About from './Components/About/About.jsx';
 
 
 const router = createBrowserRouter([
@@ -28,6 +29,11 @@ const router = createBrowserRouter([
       path :"/appDetails/:id",
       loader: () =>fetch("/appData.json"),
       Component:AppDetails
+    },{
+
+      path:"/about",
+      
+      Component :About
     }
 
    ]
