@@ -11,6 +11,7 @@ import Home from './Components/Home/Home.jsx';
 import ErrorPage from './Components/ErrorPage/ErrorPage.jsx';
 import AppDetails from './Components/AppDetails/AppDetails.jsx';
 import About from './Components/About/About.jsx';
+import Installation from './Components/Installation/Installation.jsx';
 
 
 const router = createBrowserRouter([
@@ -34,6 +35,10 @@ const router = createBrowserRouter([
       path:"/about",
       
       Component :About
+    },
+    {
+      path : "/Installation",
+      Component : Installation
     }
 
    ]
