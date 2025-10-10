@@ -1,5 +1,6 @@
 
 import './App.css'
+import "./index.css"
 
 function App() {
  
@@ -7,8 +8,6 @@ function App() {
   return (
     <>
       
-      <h1>Vite + React</h1>
-    
     </>
   )
 }

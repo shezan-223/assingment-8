@@ -1,0 +1,290 @@
+[
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png",
+"title": "Instagram",
+"companyName": "Meta",
+"id": 1,
+"description": "Share photos and videos with friends.",
+"size": 150,
+"reviews": 5000000,
+"ratingAvg": 4.5,
+"downloads": "1000M",
+"ratings": [
+{ "name": "1 star", "count": 200000 },
+{ "name": "2 star", "count": 300000 },
+{ "name": "3 star", "count": 600000 },
+{ "name": "4 star", "count": 1500000 },
+{ "name": "5 star", "count": 2700000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Tiktok_icon.svg",
+"title": "TikTok",
+"companyName": "ByteDance",
+"id": 2,
+"description": "Short video sharing platform.",
+"size": 200,
+"reviews": 8000000,
+"ratingAvg": 4.2,
+"downloads": "2000M",
+"ratings": [
+{ "name": "1 star", "count": 500000 },
+{ "name": "2 star", "count": 700000 },
+{ "name": "3 star", "count": 1200000 },
+{ "name": "4 star", "count": 2500000 },
+{ "name": "5 star", "count": 3300000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Spotify_icon.svg",
+"title": "Spotify",
+"companyName": "Spotify AB",
+"id": 3,
+"description": "Music streaming service.",
+"size": 120,
+"reviews": 3000000,
+"ratingAvg": 4.6,
+"downloads": "500M",
+"ratings": [
+{ "name": "1 star", "count": 100000 },
+{ "name": "2 star", "count": 150000 },
+{ "name": "3 star", "count": 400000 },
+{ "name": "4 star", "count": 900000 },
+{ "name": "5 star", "count": 1450000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Netflix_icon.svg",
+"title": "Netflix",
+"companyName": "Netflix Inc.",
+"id": 4,
+"description": "Watch TV shows and movies.",
+"size": 90,
+"reviews": 2000000,
+"ratingAvg": 4.3,
+"downloads": "300M",
+"ratings": [
+{ "name": "1 star", "count": 150000 },
+{ "name": "2 star", "count": 200000 },
+{ "name": "3 star", "count": 500000 },
+{ "name": "4 star", "count": 700000 },
+{ "name": "5 star", "count": 450000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg",
+"title": "WhatsApp",
+"companyName": "Meta",
+"id": 5,
+"description": "Messaging app for everyone.",
+"size": 80,
+"reviews": 10000000,
+"ratingAvg": 4.4,
+"downloads": "5000M",
+"ratings": [
+{ "name": "1 star", "count": 400000 },
+{ "name": "2 star", "count": 600000 },
+{ "name": "3 star", "count": 1500000 },
+{ "name": "4 star", "count": 3000000 },
+{ "name": "5 star", "count": 5000000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Uber_app_icon.png",
+"title": "Uber",
+"companyName": "Uber Technologies",
+"id": 6,
+"description": "Ride-hailing service.",
+"size": 110,
+"reviews": 1500000,
+"ratingAvg": 4.1,
+"downloads": "200M",
+"ratings": [
+{ "name": "1 star", "count": 150000 },
+{ "name": "2 star", "count": 200000 },
+{ "name": "3 star", "count": 400000 },
+{ "name": "4 star", "count": 500000 },
+{ "name": "5 star", "count": 250000 }
+]
+},
+{
+"image": "unnamed (1).png",
+"title": "Dulingo",
+"companyName": "Duolingo Inc.",
+"id": 7,
+"description": "Learn languages for free.",
+"size": 70,
+"reviews": 4000000,
+"ratingAvg": 4.7,
+"downloads": "500M",
+"ratings": [
+{ "name": "1 star", "count": 80000 },
+{ "name": "2 star", "count": 120000 },
+{ "name": "3 star", "count": 300000 },
+{ "name": "4 star", "count": 800000 },
+{ "name": "5 star", "count": 2692000 }
+]
+},
+{
+"image": "images.jpg",
+"title": "Candy Crush Saga",
+"companyName": "King",
+"id": 8,
+"description": "Match-3 puzzle game.",
+"size": 140,
+"reviews": 2500000,
+"ratingAvg": 4.0,
+"downloads": "1000M",
+"ratings": [
+{ "name": "1 star", "count": 250000 },
+{ "name": "2 star", "count": 300000 },
+{ "name": "3 star", "count": 600000 },
+{ "name": "4 star", "count": 800000 },
+{ "name": "5 star", "count": 550000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/1/12/YouTube_logo_2017.svg",
+"title": "YouTube",
+"companyName": "Google LLC",
+"id": 9,
+"description": "Watch and share videos online.",
+"size": 95,
+"reviews": 12000000,
+"ratingAvg": 4.3,
+"downloads": "5000M",
+"ratings": [
+{ "name": "1 star", "count": 600000 },
+{ "name": "2 star", "count": 900000 },
+{ "name": "3 star", "count": 1800000 },
+{ "name": "4 star", "count": 3600000 },
+{ "name": "5 star", "count": 5400000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg",
+"title": "Facebook",
+"companyName": "Meta",
+"id": 10,
+"description": "Connect with friends and family.",
+"size": 160,
+"reviews": 7000000,
+"ratingAvg": 4.1,
+"downloads": "3000M",
+"ratings": [
+{ "name": "1 star", "count": 350000 },
+{ "name": "2 star", "count": 525000 },
+{ "name": "3 star", "count": 1050000 },
+{ "name": "4 star", "count": 2100000 },
+{ "name": "5 star", "count": 3150000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/6/60/X_logo_2023_%28black%29.svg",
+"title": "X (formerly Twitter)",
+"companyName": "X Corp",
+"id": 11,
+"description": "Real-time updates and conversations.",
+"size": 85,
+"reviews": 4500000,
+"ratingAvg": 3.9,
+"downloads": "800M",
+"ratings": [
+{ "name": "1 star", "count": 225000 },
+{ "name": "2 star", "count": 337500 },
+{ "name": "3 star", "count": 675000 },
+{ "name": "4 star", "count": 1350000 },
+{ "name": "5 star", "count": 2025000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Snapchat_logo.svg",
+"title": "Snapchat",
+"companyName": "Snap Inc.",
+"id": 12,
+"description": "Fun photo and video sharing.",
+"size": 130,
+"reviews": 3500000,
+"ratingAvg": 4.2,
+"downloads": "600M",
+"ratings": [
+{ "name": "1 star", "count": 175000 },
+{ "name": "2 star", "count": 262500 },
+{ "name": "3 star", "count": 525000 },
+{ "name": "4 star", "count": 1050000 },
+{ "name": "5 star", "count": 1575000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_Logo_2013.svg",
+"title": "LinkedIn",
+"companyName": "LinkedIn Corporation",
+"id": 13,
+"description": "Professional networking platform.",
+"size": 105,
+"reviews": 2800000,
+"ratingAvg": 4.4,
+"downloads": "400M",
+"ratings": [
+{ "name": "1 star", "count": 84000 },
+{ "name": "2 star", "count": 126000 },
+{ "name": "3 star", "count": 252000 },
+{ "name": "4 star", "count": 756000 },
+{ "name": "5 star", "count": 1584000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Pinterest_logo.svg",
+"title": "Pinterest",
+"companyName": "Pinterest Inc.",
+"id": 14,
+"description": "Discover and save ideas.",
+"size": 115,
+"reviews": 2200000,
+"ratingAvg": 4.5,
+"downloads": "350M",
+"ratings": [
+{ "name": "1 star", "count": 66000 },
+{ "name": "2 star", "count": 99000 },
+{ "name": "3 star", "count": 198000 },
+{ "name": "4 star", "count": 594000 },
+{ "name": "5 star", "count": 1212000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg",
+"title": "Amazon Shopping",
+"companyName": "Amazon.com Inc.",
+"id": 15,
+"description": "Online shopping and deals.",
+"size": 75,
+"reviews": 6500000,
+"ratingAvg": 4.6,
+"downloads": "1500M",
+"ratings": [
+{ "name": "1 star", "count": 195000 },
+{ "name": "2 star", "count": 292500 },
+{ "name": "3 star", "count": 585000 },
+{ "name": "4 star", "count": 1755000 },
+{ "name": "5 star", "count": 3252000 }
+]
+},
+{
+"image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Google_Maps_Full_Logo.svg",
+"title": "Google Maps",
+"companyName": "Google LLC",
+"id": 16,
+"description": "Navigation and local search.",
+"size": 65,
+"reviews": 5500000,
+"ratingAvg": 4.3,
+"downloads": "1200M",
+"ratings": [
+{ "name": "1 star", "count": 275000 },
+{ "name": "2 star", "count": 412500 },
+{ "name": "3 star", "count": 825000 },
+{ "name": "4 star", "count": 1650000 },
+{ "name": "5 star", "count": 2427500 }
+]
+}
+]
