@@ -2,8 +2,8 @@ import React, { Suspense } from 'react';
 import SingleApp from '../SingleApp/SingleApp';
 import useProduct from '../Hooks/useProduct';
 import { Link } from 'react-router';
-const Application = ({appdata}) => {
-const {products,loading,error} =useProduct()
+const Application = () => {
+const {products,} =useProduct()
 console.log(products);
 
 
