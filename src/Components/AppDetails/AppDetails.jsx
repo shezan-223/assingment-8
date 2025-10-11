@@ -1,9 +1,9 @@
 
-import { useLoaderData, useParams } from 'react-router';
+import { Link, useLoaderData, useParams } from 'react-router';
 import { FaDownload } from "react-icons/fa6";
 import { FaStar } from "react-icons/fa";
 import { BiSolidLike } from "react-icons/bi";
-
+import { BarChart, Bar, Rectangle, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 
 
 
@@ -14,13 +14,43 @@ const AppDetails = () => {
     const appId =parseInt(id)
     
     const data = useLoaderData()
-    console.log(data);
+    
     
    const oneApp =data.find(app =>app.id === appId)
     console.log(oneApp);
+
+
+    if (!oneApp) 
+        return <div className='flex flex-col justify-center items-center text-center mt-10 '>
+            
+            <img className='lg: h-[500px] lg:w-[750px] ' src="/assets/App-Error.png" alt="" />
+            <h2 className="text-4xl  font-bold">App not found</h2>
+            <p>The App you are requesting is not found on our system.  please try another apps</p>
+
+          <Link to={-1}>
+           <button className='bg-gradient-to-r from-violet-600 to-purple-400 flex-none p-2 px-3 rounded-2xl text-white'>Go back</button> </Link>
+          
+        </div> 
+
+
+
+
     const {image,title,companyName,downloads,ratingAvg,reviews,rating,description,size}
     
     =oneApp ;
+
+     const chartData = oneApp.ratings.map((r) => ({
+    name: r.name,   
+    
+    count: r.count, 
+    
+  }));
+
+    console.log(chartData);
+    
+
+
+
 
     const handleAddtoLocal =()=>{
         const existingList =JSON.parse(localStorage.getItem('install'))
@@ -45,8 +75,7 @@ const AppDetails = () => {
        localStorage.setItem("install",JSON.stringify(updatedList))
        
        
-        // localStorage.setItem("install",JSON.stringify(oneApp))
-
+        
     }
     
      
@@ -104,8 +133,29 @@ const AppDetails = () => {
         <div className="w-full md:w-[700px] h-[350px] bg-gray-50 rounded-lg shadow p-4" >
 
          
+      <ResponsiveContainer width="100%" height="100%">
+      <BarChart
+        width={500}
+        height={300}
+        data={chartData}
+        layout="vertical"
+        margin={{
+          top: 5,
+          right: 30,
+          left: 20,
+          bottom: 5,
+        }}
+      >
+        <CartesianGrid strokeDasharray="3 3" />
+        <XAxis type="number" />
+        <YAxis dataKey="name" type="category" />
+        <Tooltip />
+        <Legend />
+        <Bar dataKey="count" fill="#FF8811" activeBar={<Rectangle fill="pink" stroke="blue" />} />
+        <Bar dataKey="downlods" fill="#82ca9d" activeBar={<Rectangle fill="gold" stroke="purple" />} />
+      </BarChart>
+    </ResponsiveContainer>
         </div>
-      
         </div>
     );
 };

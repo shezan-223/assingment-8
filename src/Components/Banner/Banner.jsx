@@ -12,9 +12,9 @@ const Banner = () => {
             </section>
 
     <section className='flex justify-center items-center gap-4 mb-4'>
-        <button className='border-1 border-gray-400 p-2  font-bold flex items-center justify-between'><img className='h-[32px] ' src="/unnamed.png" alt="" /> Google Play</button>
+        <button className='border-1 border-gray-400 p-2  font-bold flex items-center justify-between'><img className='h-[32px] ' src="../unnamed.png" alt="" /> Google Play</button>
 
-         <button className='border-1 border-gray-400 p-2 font-bold flex items-center justify-between'><img className='h-[32px] ' src="/app-store-og.png" alt="" />App store </button>
+         <button className='border-1 border-gray-400 p-2 font-bold flex items-center justify-between'><img className='h-[32px] ' src="../app-store-og.png" alt="" />App store </button>
     </section>
 
     <section className='flex justify-center items-center'>

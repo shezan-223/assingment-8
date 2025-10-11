@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { FaStar } from "react-icons/fa";
 import { FaDownload } from "react-icons/fa";
+import { ToastContainer, toast } from 'react-toastify';
 
 const Installation = () => {
 
@@ -11,11 +12,45 @@ const Installation = () => {
 
 
     },[])
+
+    
+   
+    const handleRemove =(id)=>{
+        const existingList =JSON.parse(localStorage.getItem('install'))
+       
+
+       let updatedList =  existingList.filter(p =>  p.id !== id)
+
+setInstall(updatedList)
+
+       localStorage.setItem("install",JSON.stringify(updatedList))
+
+
+
+
+    
+        
+
+         
+
+       
+        
+
+       
+       
+       
+    }
+
+
+
+
+const notify = () => toast("App uninstall");
     
     
     return (
+        
         <div className='space-y-6 '>
-         <h1> install :{wishInstall.length}</h1>   
+         <h1 className='text-2xl font-bold shadow-2xl container mx-auto'> install :{wishInstall.length}</h1>   
 
 
          <div className='space-y-3'>
@@ -40,8 +75,8 @@ const Installation = () => {
 <p className='text-gray-400 text-[22px] font-semibold'><FaDownload /> {p.size} MB</p>
     </div>
 
-    <div className="card-actions justify-end">
-      <button className="btn btn-primary">Uninstall</button>
+    <div  className="card-actions justify-end" onClick={notify}>
+      <button onClick={() => handleRemove(p.id)}   className="btn btn-primary">Uninstall</button>
     </div>
   </div>
 </div>)}
@@ -53,21 +88,3 @@ const Installation = () => {
 
 export default Installation;
 
-// // "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Google_Maps_Logo_2020.svg",
-// "title": "Google Maps",
-// "companyName": "Google LLC",
-// "id": 16,
-// "description": "Get turn-by-turn navigation, explore local businesses, and discover places nearby. Save your favorite spots and share routes.",
-// "size": 65,
-// "reviews": 5500000,
-// "ratingAvg": 4.3,
-// "downloads": "1200M",
-// "ratings": [
-// { "name": "1 star", "count": 275000 },
-// { "name": "2 star", "count": 412500 },
-// { "name": "3 star", "count": 825000 },
-// { "name": "4 star", "count": 1650000 },
-// { "name": "5 star", "count": 2427500 }
-// ]
-// }
-// ]

@@ -23,12 +23,12 @@ const router = createBrowserRouter([
      {
       index :true ,
       path:"/home" ,
-      loader: () =>fetch("../appData.json"),
+      loader: () =>fetch("/appData.json"),
       Component :Home
     },
     {
       path :"/appDetails/:id",
-      loader: () =>fetch("../appData.json"),
+      loader: () =>fetch("/appData.json"),
       Component:AppDetails
     },{
 
